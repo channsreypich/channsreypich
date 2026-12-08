@@ -22,7 +22,7 @@ jobs:
           node-version: 20
 
       - name: Build cards and update README
-        run: node .github/scripts/update-profile.js
+        run: node .github/scripts/update-projects.js
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
