@@ -79,9 +79,9 @@
 
 <!-- PROJECTS:START -->
 <p align="center">
-  <a href="https://github.com/channsreypich/keycloak_rag"><img src="https://github-readme-stats.vercel.app/api/pin/?username=channsreypich&repo=keycloak_rag&bg_color=0f1f22&title_color=7ee8c9&text_color=c9d1d9&icon_color=5fd3b5&border_color=2f6f63" /></a>
-  <a href="https://github.com/channsreypich/hrms_web_nextui"><img src="https://github-readme-stats.vercel.app/api/pin/?username=channsreypich&repo=hrms_web_nextui&bg_color=0f1f22&title_color=7ee8c9&text_color=c9d1d9&icon_color=5fd3b5&border_color=2f6f63" /></a>
-  <a href="https://github.com/channsreypich/dombonkhom_web_ui"><img src="https://github-readme-stats.vercel.app/api/pin/?username=channsreypich&repo=dombonkhom_web_ui&bg_color=0f1f22&title_color=7ee8c9&text_color=c9d1d9&icon_color=5fd3b5&border_color=2f6f63" /></a>
+  <a href="https://github.com/channsreypich/keycloak_rag"><img src="assets/project-1.svg" width="32%" alt="keycloak_rag" /></a>
+  <a href="https://github.com/channsreypich/hrms_web_nextui"><img src="assets/project-2.svg" width="32%" alt="hrms_web_nextui" /></a>
+  <a href="https://github.com/channsreypich/dombonkhom_web_ui"><img src="assets/project-3.svg" width="32%" alt="dombonkhom_web_ui" /></a>
 </p>
 <!-- PROJECTS:END -->
 
