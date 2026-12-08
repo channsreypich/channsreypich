@@ -63,7 +63,7 @@
       <sub>Main language across my public repositories</sub>
     </td>
     <td align="left" width="33%">
-      <h3>▍<!-- FEATURED:START -->hrms_web_nextui<!-- FEATURED:END --></h3>
+      <h3>▍<!-- FEATURED:START -->keycloak_rag<!-- FEATURED:END --></h3>
       <sub>Featured project</sub>
     </td>
     <td align="left" width="33%">
@@ -79,9 +79,9 @@
 
 <!-- PROJECTS:START -->
 <p align="center">
+  <a href="https://github.com/channsreypich/keycloak_rag"><img src="https://github-readme-stats.vercel.app/api/pin/?username=channsreypich&repo=keycloak_rag&bg_color=0f1f22&title_color=7ee8c9&text_color=c9d1d9&icon_color=5fd3b5&border_color=2f6f63" /></a>
   <a href="https://github.com/channsreypich/hrms_web_nextui"><img src="https://github-readme-stats.vercel.app/api/pin/?username=channsreypich&repo=hrms_web_nextui&bg_color=0f1f22&title_color=7ee8c9&text_color=c9d1d9&icon_color=5fd3b5&border_color=2f6f63" /></a>
   <a href="https://github.com/channsreypich/dombonkhom_web_ui"><img src="https://github-readme-stats.vercel.app/api/pin/?username=channsreypich&repo=dombonkhom_web_ui&bg_color=0f1f22&title_color=7ee8c9&text_color=c9d1d9&icon_color=5fd3b5&border_color=2f6f63" /></a>
-  <a href="https://github.com/channsreypich/keycloak_rag"><img src="https://github-readme-stats.vercel.app/api/pin/?username=channsreypich&repo=keycloak_rag&bg_color=0f1f22&title_color=7ee8c9&text_color=c9d1d9&icon_color=5fd3b5&border_color=2f6f63" /></a>
 </p>
 <!-- PROJECTS:END -->
 
