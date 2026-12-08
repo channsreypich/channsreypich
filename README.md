@@ -1,14 +1,5 @@
 <!-- ═════════════════════════  HERO  ═════════════════════════ -->
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:0f2a2c,55:1d4f4a,100:2b4a6e&text=ChannSreypich&fontColor=c8fff0&fontSize=62&fontAlignY=44&desc=@channsreypich%20%20·%20%20Developer%20and%20Analyzer&descSize=18&descAlignY=72&descAlign=50" alt="ChannSreypich banner" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-0f2a2c?style=for-the-badge&logo=typescript&logoColor=7ee8c9" />
-  <img src="https://img.shields.io/badge/JavaScript-0f2a2c?style=for-the-badge&logo=javascript&logoColor=7ee8c9" />
-  <img src="https://img.shields.io/badge/Vue-0f2a2c?style=for-the-badge&logo=vuedotjs&logoColor=7ee8c9" />
-  <img src="https://img.shields.io/badge/Blade-0f2a2c?style=for-the-badge&logo=laravel&logoColor=7ee8c9" />
-</p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="ChannSreypich" /></p>
 
 <h1 align="center">Chhun Chansreypich</h1>
 
@@ -56,22 +47,7 @@
 
 ## 🚀 What I'm shipping
 
-<table>
-  <tr>
-    <td align="left" width="33%">
-      <h3>▍TypeScript</h3>
-      <sub>Main language across my public repositories</sub>
-    </td>
-    <td align="left" width="33%">
-      <h3>▍<!-- FEATURED:START -->keycloak_rag<!-- FEATURED:END --></h3>
-      <sub>Featured project</sub>
-    </td>
-    <td align="left" width="33%">
-      <h3>▍Impact</h3>
-      <sub>Shipping steadily, one commit at a time</sub>
-    </td>
-  </tr>
-</table>
+<p align="center"><img src="assets/highlights.svg" width="100%" alt="Highlights" /></p>
 
 ---
 
@@ -89,18 +65,17 @@
 
 ## 📡 Signal
 
+<p align="center"><img src="assets/signal.svg" width="100%" alt="Profile Signal" /></p>
+
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=channsreypich&show_icons=true&include_all_commits=true&count_private=true&bg_color=0f1f22&title_color=7ee8c9&text_color=c9d1d9&icon_color=5fd3b5&border_color=2f6f63&custom_title=Profile%20Signal" />
-  <img height="170" src="https://streak-stats.demolab.com/?user=channsreypich&background=0f1f22&border=2f6f63&stroke=2f6f63&ring=7ee8c9&fire=8b7cf6&currStrNum=7ee8c9&sideNums=c9d1d9&currStrLabel=7ee8c9&sideLabels=7ee8c9&dates=8b949e" />
+  <img width="100%" src="https://streak-stats.demolab.com/?user=channsreypich&background=10262A&border=3D8F80&stroke=3D8F80&ring=7EE8C9&fire=8B7CF6&currStreakNum=7EE8C9&sideNums=D9FFF3&currStreakLabel=7EE8C9&sideLabels=7EE8C9&dates=8AA8A2&border_radius=20" alt="Streak" />
 </p>
 
 ---
 
 ## 🧩 Stack
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=channsreypich&layout=compact&langs_count=6&bg_color=0f1f22&title_color=7ee8c9&text_color=c9d1d9&border_color=2f6f63&custom_title=Language%20Stack" />
-</p>
+<p align="center"><img src="assets/stack.svg" width="100%" alt="Language Stack" /></p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,vue,laravel,html,css,tailwind,react,nextjs,java,python,mysql,postgres,docker,git,github,linux&perline=9&theme=dark" />
@@ -139,11 +114,7 @@
 
 ## 📈 Activity
 
-<p align="center">
-  <a href="https://github.com/channsreypich">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=channsreypich&bg_color=0f1f22&color=7ee8c9&line=5fd3b5&point=c8fff0&area=true&area_color=1d4f4a&hide_border=true&custom_title=Contribution%20Activity" />
-  </a>
-</p>
+<p align="center"><img src="assets/activity.svg" width="100%" alt="Contribution Activity" /></p>
 
 ---
 
@@ -162,7 +133,3 @@
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=6&color=0:0f2a2c,55:1d4f4a,100:2b4a6e" />
-</p>
