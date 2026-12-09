@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c4a45"/><stop offset="0.55" stop-color="#112b2e"/><stop offset="1" stop-color="#22385a"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.22" cy="0" r="0.45">
+      <stop offset="0" stop-color="#5fd3b5" stop-opacity="0.35"/><stop offset="1" stop-color="#5fd3b5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.95" cy="1" r="0.4">
+      <stop offset="0" stop-color="#6b7fd6" stop-opacity="0.35"/><stop offset="1" stop-color="#6b7fd6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="838" height="228" rx="24" fill="url(#bg)" stroke="#3d8f80" stroke-width="1.5"/>
+  <rect x="1" y="1" width="838" height="228" rx="24" fill="url(#glow1)"/>
+  <rect x="1" y="1" width="838" height="228" rx="24" fill="url(#glow2)"/>
+  <text x="30" y="52" font-size="28" font-weight="800" fill="#d9fff3">Profile Signal</text>
+  <text x="32" y="76" font-size="13" font-weight="600" letter-spacing="1.5" fill="#7ee8c9">Live GitHub stats, refreshed daily</text>
+  <circle cx="810" cy="30" r="5" fill="#7ee8c9"/>
+  <rect x="28" y="92" width="182" height="110" rx="18" fill="#10262a" fill-opacity="0.75" stroke="#2a6a60" stroke-width="1.2"/>
+  <text x="50" y="122" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7ee8c9">Stars</text>
+  <text x="50" y="164" font-size="38" font-weight="800" fill="#7ee8c9">0</text>
+  <rect x="50" y="178" width="138" height="6" rx="3" fill="#24403f"/>
+  <rect x="50" y="178" width="8" height="6" rx="3" fill="#7ee8c9"/>
+  <rect x="224" y="92" width="182" height="110" rx="18" fill="#10262a" fill-opacity="0.75" stroke="#2a6a60" stroke-width="1.2"/>
+  <text x="246" y="122" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7ee8c9">Contributions</text>
+  <text x="246" y="164" font-size="38" font-weight="800" fill="#8b7cf6">121</text>
+  <rect x="246" y="178" width="138" height="6" rx="3" fill="#24403f"/>
+  <rect x="246" y="178" width="33.396" height="6" rx="3" fill="#8b7cf6"/>
+  <rect x="420" y="92" width="182" height="110" rx="18" fill="#10262a" fill-opacity="0.75" stroke="#2a6a60" stroke-width="1.2"/>
+  <text x="442" y="122" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7ee8c9">Repos</text>
+  <text x="442" y="164" font-size="38" font-weight="800" fill="#5b8def">29</text>
+  <rect x="442" y="178" width="138" height="6" rx="3" fill="#24403f"/>
+  <rect x="442" y="178" width="40.019999999999996" height="6" rx="3" fill="#5b8def"/>
+  <rect x="616" y="92" width="182" height="110" rx="18" fill="#10262a" fill-opacity="0.75" stroke="#2a6a60" stroke-width="1.2"/>
+  <text x="638" y="122" font-size="13" font-weight="700" letter-spacing="1.5" fill="#7ee8c9">Followers</text>
+  <text x="638" y="164" font-size="38" font-weight="800" fill="#5fc6d3">0</text>
+  <rect x="638" y="178" width="138" height="6" rx="3" fill="#24403f"/>
+  <rect x="638" y="178" width="8" height="6" rx="3" fill="#5fc6d3"/>
+  <text x="820" y="218" text-anchor="end" font-size="11" font-weight="600" fill="#8aa8a2" opacity="0.8">@channsreypich</text>
+</svg>
